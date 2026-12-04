@@ -1,0 +1,10 @@
+#selct {
+	width: 100px;
+    height: 100px;
+    margin-top: 3px;
+    appearance: none;
+    color: transparent;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url('assets/none.png');
+}
