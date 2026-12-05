@@ -1,0 +1,24 @@
+#selct {
+	width: 100px;
+    height: 100px;
+    margin-top: 3px;
+    color: transparent;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url('assets/none.png');
+}
+#desc {
+	width: 300px;
+	white-space: pre-line;
+}
+#ver {
+	white-space: pre-line;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.row p {
+  margin: 0; 
+}
