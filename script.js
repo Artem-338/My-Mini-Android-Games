@@ -17,7 +17,7 @@ const DECRPS = {
 };
 const VERS = {
 	none: ['', ''],
-	catchtheapple: ['0.0.2', 'Что нового: нечего'],
+	catchtheapple: ['0.0.6', 'Что нового:\n — Звуки которых нет\n — Меню\n — Неработающая кнопка выхода'],
 };
 
 function updateScreen(){
